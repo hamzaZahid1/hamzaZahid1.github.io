@@ -6,7 +6,7 @@
 <style>body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Hamza Zahid · GTM Engineer</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Hamza Zahid, GTM Engineer. Clay, n8n and HubSpot case studies: job-change detection, M&amp;A buyer and seller prospecting in Clay, a 185,000+ lead qualification engine and a company enrichment pipeline.">
+<meta name="description" content="Hamza Zahid, GTM Engineer. Clay Certified and HubSpot Revenue Operations Certified. Case studies: job-change detection, M&amp;A buyer and seller prospecting in Clay, a 185,000+ lead qualification engine and a company enrichment pipeline.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -180,6 +180,14 @@ a.bc:hover { outline: 2px solid rgba(20,33,61,.25); }
 .bc:not(.b-white) .tools { gap: 5px; }
 .bc:not(.b-white) .lg { height: 24px; padding: 0 8px; gap: 5px; font-size: 11px; border-radius: 6px; }
 .bc:not(.b-white) .lg img { height: 12px; max-width: 58px; }
+/* certification badges right under the name, so they are seen in the first seconds */
+.creds { display: flex; flex-wrap: wrap; gap: 10px; }
+.cred { display: inline-flex; align-items: center; gap: 12px; padding: 9px 16px 9px 12px; background: #fff; color: #18212C; border: 1px solid rgba(20,33,61,.18); border-radius: 10px; text-decoration: none; }
+.cred:hover { border-color: #2A5D84; }
+.cred img { height: 22px; width: auto; max-width: 84px; display: block; }
+.cred span { display: grid; line-height: 1.25; }
+.cred b { font-size: 0.95rem; font-weight: 600; }
+.cred small { font-size: 0.78rem; color: #4A5878; }
 </style>
 </head>
 <body>
@@ -190,6 +198,10 @@ a.bc:hover { outline: 2px solid rgba(20,33,61,.25); }
   <header class="hero">
     <p class="eyebrow">Portfolio · GTM Engineering</p>
     <h1>Hamza Zahid</h1>
+    <div class="creds" aria-label="Certifications">
+      <a class="cred" href="https://www.gtmcerts.com/cert/credentials/b1ad4a33-f6c3-4fad-a09f-3ca906c2f403" target="_blank" rel="noopener"><img src="logos/clay.avif" alt="Clay logo"><span><b>Clay Certified</b><small>Outbound Automation · Dec 2026</small></span></a>
+      <a class="cred" href="https://app-na2.hubspot.com/academy/achievements/w6p419qp/en/1/hamza-zahid/revenue-operations" target="_blank" rel="noopener"><img src="logos/hubspot.svg" alt="HubSpot logo"><span><b>HubSpot Certified</b><small>Revenue Operations</small></span></a>
+    </div>
     <p class="role"><a href="https://app-na2.hubspot.com/academy/achievements/w6p419qp/en/1/hamza-zahid/revenue-operations" target="_blank" rel="noopener">GTM Engineer · Senior Revenue Operations · HubSpot Certified Professional</a></p>
     <p class="pitch">I build &amp; scale GTM Systems for B2B Companies. 7+ years in B2B growth, implementing go-to-market strategy.</p>
     <div class="bento" aria-label="Selected work and stack">
